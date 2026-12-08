@@ -1,0 +1,29 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": "Tailwind CSS v4 theme configuration block."
+    },
+    {
+      "name": "@import",
+      "description": "Tailwind CSS v4 import (e.g. @import \"tailwindcss\")."
+    },
+    {
+      "name": "@source",
+      "description": "Tailwind CSS v4 content source paths."
+    },
+    {
+      "name": "@utility",
+      "description": "Tailwind CSS v4 custom utility."
+    },
+    {
+      "name": "@variant",
+      "description": "Tailwind CSS v4 custom variant."
+    },
+    {
+      "name": "@apply",
+      "description": "Tailwind CSS apply directive."
+    }
+  ]
+}
